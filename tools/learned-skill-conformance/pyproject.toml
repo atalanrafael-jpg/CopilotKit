@@ -6,7 +6,7 @@ dependencies = [
   "copilotkit-intelligence-langgraph",
   "copilotkit-intelligence-adk",
   "langchain-openai>=1,<2",
-  "litellm>=1.75,<2",
+  "litellm>=1.100.4,<2",
 ]
 
 [tool.uv]
